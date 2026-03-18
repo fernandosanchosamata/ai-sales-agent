@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASS}
+    driver-class-name: org.postgresql.Driver
+  flyway:
+    enabled: true
+  data:
+    redis:
+      host: ${REDIS_HOST}
+      port: ${REDIS_PORT:6379}
+
+whatsapp:
+  token: ${WHATSAPP_TOKEN}
+  verify-token: ${WHATSAPP_VERIFY_TOKEN}
+  phone-number-id: ${WHATSAPP_PHONE_NUMBER_ID}
